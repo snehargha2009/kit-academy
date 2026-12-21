@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Diploma Academy - Learn skills that build your future</title>
+</head>
+<body>
+    <div class="prog"><i id="prog"></i></div>
+    <div class="spot" id="spot"></div>
+    <div class="cur" id="cur"></div>
+
+    <nav id="nav">
+        <a class="brand" href="#top"><i></i>Diploma Academy</a>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#how">How it works</a></li>
+            <li><a href="#fees">Fees</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-w mag" href="#contact">Enroll</a>
+    </nav>
+
+    <header class="hero" id="top">
+        <canvas id="stars"></canvas>
+        <div class="floor"></div>
+        <div class="beam"></div>
+        <div class="orbit" id="orbit"><i></i><div class="mark"><svg viewBox="0 0 24 24"><path pathLength="1" d="M12 3l9 5v8l-9 5-9-5V8z"/><path pathLength="1" d="M12 3v18M3 8l9 5 9-5"/></svg></div></div>
+        <div class="copy" id="copy">
+            <div class="kicker"><b></b>Diploma classes</div>
+            <h1 id="title">Learn the skills that build your future.</h1>
+            <p class="lead">Diploma classes in websites, game development, Photoshop, programming and databases. Practical, project-based and taught step by step.</p>
+            <div class="cta"><a class="btn btn-w mag" href="#contact">Enroll now</a><a class="btn btn-g mag" href="#courses">See courses</a></div>
+        </div>
+        <div class="scroll"><span>Scroll</span><i></i></div>
+    </header>
+
+    <div class="marq">
+        <div class="row"><span>Websites</span><span class="s">HTML</span><span>Game Development</span><span>Adobe Photoshop</span><span class="s">C</span><span>C++</span><span>Python</span><span>Database Management</span><span>Websites</span><span class="s">HTML</span><span>Game Development</span><span>Adobe Photoshop</span><span class="s">C</span><span>C++</span><span>Python</span><span>Database Management</span></div>
+        <div class="row rev"><span class="s">Database Management</span><span>Python</span><span class="s">C++</span><span>C</span><span>Adobe Photoshop</span><span>Game Development</span><span class="s">HTML</span><span>Websites</span><span class="s">Database Management</span><span>Python</span><span class="s">C++</span><span>C</span><span>Adobe Photoshop</span><span>Game Development</span><span class="s">HTML</span><span>Websites</span></div>
+    </div>
+
+    <section id="about">
+        <div class="head rv"><span class="pill">About the class</span><h2>Why learn with us?</h2><p>A diploma that focuses on doing, not just reading. Every module ends with work you can show.</p></div>
+        <div class="stats rv">
+            <div class="stat"><b data-to="8">8</b><small>Courses</small></div>
+            <div class="stat"><b data-to="4">4</b><small>Steps to your diploma</small></div>
+            <div class="stat"><b data-to="3">3</b><small>Ways we support you</small></div>
+        </div>
+        <div class="feat">
+            <div class="rv" style="--d:0s"><article class="card tilt">
+            <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg></div>
+            <h3>Hands-on practice</h3>
+            <p>Every topic comes with exercises you complete in class, not just slides to watch.</p>
+            </article></div>
+            <div class="rv" style="--d:.12s"><article class="card tilt">
+            <div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 9h16M9 9v11"/></svg></div>
+            <h3>Real projects</h3>
+            <p>Build websites, games, edited designs and databases that you can put in your portfolio.</p>
+            </article></div>
+            <div class="rv" style="--d:.24s"><article class="card tilt">
+            <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
+            <h3>Clear progress</h3>
+            <p>Regular checks along the way, so you always know where you stand and what comes next.</p>
+            </article></div>
+        </div>
+    </section>
+
+    <section id="courses">
+        <div class="head rv"><span class="pill">Courses</span><h2>Pick your path.</h2><p>Take one skill or combine several. Fees depend on the course, so ask us for the exact amount.</p></div>
+        <div class="courses">
+            <div class="rv" style="--d:0s"><article class="card course tilt"><span class="num">01</span><h3>Websites</h3><p>Build and launch responsive websites from scratch.</p><div class="chips"><span style="--c:0">HTML</span><span style="--c:1">CSS</span><span style="--c:2">JavaScript</span></div><div class="fee"><span>Fee: depends on course</span><a href="#contact">Ask fee</a></div></article></div>
+            <div class="rv" style="--d:.08s"><article class="card course tilt"><span class="num">02</span><h3>Game Development</h3><p>Design and code simple games with logic, levels and scoring.</p><div class="chips"><span style="--c:0">Logic</span><span style="--c:1">2D games</span><span style="--c:2">Python</span></div><div class="fee"><span>Fee: depends on course</span><a href="#contact">Ask fee</a></div></article></div>
+            <div class="rv" style="--d:.16s"><article class="card course tilt"><span class="num">03</span><h3>Adobe Photoshop</h3><p>Edit photos and make posters and social posts that look professional.</p><div class="chips"><span style="--c:0">Retouching</span><span style="--c:1">Layers</span><span style="--c:2">Design</span></div><div class="fee"><span>Fee: depends on course</span><a href="#contact">Ask fee</a></div></article></div>
+            <div class="rv" style="--d:.24s"><article class="card course tilt"><span class="num">04</span><h3>HTML</h3><p>Structure pages with clean markup, forms and tables.</p><div class="chips"><span style="--c:0">Tags</span><span style="--c:1">Forms</span><span style="--c:2">Semantics</span></div><div class="fee"><span>Fee: depends on course</span><a href="#contact">Ask fee</a></div></article></div>
+            <div class="rv" style="--d:0s"><article class="card course tilt"><span class="num">05</span><h3>C Programming</h3><p>Learn the foundations of logic, memory and problem solving.</p><div class="chips"><span style="--c:0">Syntax</span><span style="--c:1">Pointers</span><span style="--c:2">Arrays</span></div><div class="fee"><span>Fee: depends on course</span><a href="#contact">Ask fee</a></div></article></div>
+            <div class="rv" style="--d:.08s"><article class="card course tilt"><span class="num">06</span><h3>C++</h3><p>Move into object-oriented programming with classes and the STL.</p><div class="chips"><span style="--c:0">OOP</span><span style="--c:1">Classes</span><span style="--c:2">STL</span></div><div class="fee"><span>Fee: depends on course</span><a href="#contact">Ask fee</a></div></article></div>
+            <div class="rv" style="--d:.16s"><article class="card course tilt"><span class="num">07</span><h3>Python</h3><p>Write scripts, automate everyday tasks and work with data.</p><div class="chips"><span style="--c:0">Basics</span><span style="--c:1">Files</span><span style="--c:2">Automation</span></div><div class="fee"><span>Fee: depends on course</span><a href="#contact">Ask fee</a></div></article></div>
+            <div class="rv" style="--d:.24s"><article class="card course tilt"><span class="num">08</span><h3>Database Management</h3><p>Design tables and write queries to manage real information.</p><div class="chips"><span style="--c:0">SQL</span><span style="--c:1">Design</span><span style="--c:2">Queries</span></div><div class="fee"><span>Fee: depends on course</span><a href="#contact">Ask fee</a></div></article></div>
+        </div>
+    </section>
+
+    <section id="how">
+        <div class="head rv"><span class="pill">Learn · Practice · Build · Grow</span><h2>How the class works</h2><p>From choosing a course to finishing your diploma, in four simple steps.</p></div>
+        <div class="steps-wrap" id="steps">
+            <div class="track"><i id="trackfill"></i></div>
+            <div class="steps">
+            <div class="card step">
+                <span class="num">01</span>
+                <h3>Choose a course</h3>
+                <p>Pick one skill or combine a few to match your goals.</p>
+                <div class="vis box">
+                <div class="opt"><i></i>Websites</div>
+                <div class="opt"><i></i>Python</div>
+                <div class="opt"><i></i>Database Management</div>
+                </div>
+            </div>
+            <div class="card step">
+                <span class="num">02</span>
+                <h3>Learn in class</h3>
+                <p>Clear lessons with examples you follow along with on your own screen.</p>
+                <div class="vis box">
+                <div class="check">
+                <div style="--c:0"><b></b>Basics explained</div>
+                <div style="--c:1"><b></b>Live example</div>
+                <div style="--c:2" class="off"><b></b>Your turn to practise</div>
+                </div>
+                </div>
+            </div>
+            <div class="card step">
+                <span class="num">03</span>
+                <h3>Practise and build</h3>
+                <p>Exercises and mini projects after each module keep the skills fresh.</p>
+                <div class="vis box"><pre class="code" id="typed"></pre></div>
+            </div>
+            <div class="card step">
+                <span class="num">04</span>
+                <h3>Get your diploma</h3>
+                <p>Complete the course and receive your diploma from the academy.</p>
+                <div class="vis box"><div class="cert"><small>Certificate</small><strong>Diploma completed</strong><span>Your name here</span></div></div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="fees">
+        <div class="fees">
+        <div class="rv"><div class="card">
+        <span class="pill">Fees</span>
+        <h2>Fees depend on the course.</h2>
+        <p>Each course has its own duration, syllabus and batch timing, so we share the exact fee once we know what you want to learn.</p>
+        </div></div>
+        <div class="rv" style="--d:.12s"><div class="gb">
+        <ul class="flist">
+            <li style="--c:0">Batch timings that suit your schedule</li>
+            <li style="--c:1">Ask us about payment options</li>
+            <li style="--c:2">Ask us about a demo class before you join</li>
+        </ul>
+        <a class="btn btn-w mag" href="#contact">Ask about fees</a>
+        </div></div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="contact">
+        <div class="rv">
+        <span class="pill">Contact</span>
+        <h2>Ready to start learning?</h2>
+        <p class="lead2">Message us for course details, exact fees and batch timings.</p>
+        <div style="margin-top:30px;display:flex;gap:12px;flex-wrap:wrap">
+            <a class="btn btn-w mag" href="mailto:hello@yourclass.com">Enroll now</a>
+            <a class="btn btn-g mag" href="tel:+000000000">Call us</a>
+        </div>
+        </div>
+        <div class="rows rv" style="--d:.15s">
+        <div><small>Phone</small><a href="tel:+000000000">+00 000 000 000</a></div>
+        <div><small>Email</small><a href="mailto:hello@yourclass.com">hello@yourclass.com</a></div>
+        <div><small>Address</small><span>Your street address, City</span></div>
+        <div><small>Timings</small><span>Mon – Sat · 10:00 – 18:00</span></div>
+        </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wm">DIPLOMA</div>
+        <div class="frow"><span>© Diploma Academy</span><span>Learn · Practice · Build · Grow</span></div>
+    </footer>
+</body>
+</html>
